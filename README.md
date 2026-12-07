@@ -369,7 +369,7 @@ A curated list of awesome Kaspa resources, tools, and projects.
 | [Kaspa.Host](https://kaspa.host/) | Node connectivity tester | P2P-gRPC testing, Accessibility checks, Node diagnostics, Connection testing | Proprietary |  |
 | [Kaspa Network Hashrate](https://hashrate.kaspa.ws/) | Hashrate visualization | Hashrate tracking, Charts/graphs, Network health, Historical data | Proprietary |  |
 | [Kaspa Address Labels](https://labels.kaspa.ws/) | Address labeling tool | Public labels, Address transparency, Wallet identification, Community-driven | Proprietary |  |
-
+| [Kaspa2](https://kaspa2.com/) | Tax reports for Koinly and CoinTracker | Kaspa L1, Igra and Kasplex L2, KRC-20/KCC-20 tokens and NFTs, Swaps, pools, bridges and lending, Free preview, Wallet lookup | Proprietary |  |
 [⬆ Back to Index](#index)
 
 ---
