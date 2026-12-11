@@ -115,6 +115,7 @@ A curated list of awesome Kaspa resources, tools, and projects.
 | [Kaspa Register](https://github.com/laudena/kaspa_register) | NFC point-of-sale payment request system | Flask app, NFC support, Payment URIs, POS integration | Unlicensed |  |
 | [Kasmage](https://github.com/ethanvillalobos8/kasmage) | CLI monitoring tool for transaction alerts | Command-line interface, Live transaction monitoring, Alert system, Python-based | [MIT](https://github.com/ethanvillalobos8/kasmage/blob/main/LICENSE) |  |
 | [BLanim](https://github.com/ShaiW/blanim) | BlockDAG animation visualization library | Python/Manim extension, BlockDAG animations, Educational visualizations, Open-source | [MIT](https://github.com/ShaiW/blanim/blob/main/LICENSE) |  |
+| [ChainChime](https://t.me/ChainChimeBot?start=awesome_kaspa) | Telegram bot that watches any Kaspa address for incoming and outgoing KAS | Watch-only (public address), Up to 5 addresses per chat, Minimum amount per address, Address names, Balance with USD value, Explorer link per transfer | Proprietary |  |
 
 
 [⬆ Back to Index](#index)
