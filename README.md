@@ -218,6 +218,7 @@ A curated list of awesome Kaspa resources, tools, and projects.
 | [LetsExchange](https://letsexchange.io/) | Crypto-to-crypto exchange | Instant swaps, 3500+ pairs, Cashback, No limits |
 | [CoinoSwap](https://www.coinoswap.com/) | Non-custodial aggregator | No registration, Best rates, Aggregator, Non-custodial |
 | [HoudiniSwap](https://houdiniswap.com/) | Privacy-focused Monero swaps | Monero integration, Anonymous, Cross-chain, Privacy-first |
+| [Silent.Exchange](https://silent.exchange/?s=l-awesomekaspa) | No-account swap service (Est. 2021) | Native KAS, 1,100+ coins and networks, No sign-up or email, Fixed/floating rates, Tor and I2P |
 | [Swyftx](https://swyftx.com/) | Australian crypto exchange | 440+ cryptos, Recurring buys, Stop-loss, Tax reports, AU regulated |
 | [Kriptomat](https://kriptomat.io/) | European exchange (Estonia) | 350+ cryptocurrencies, EU regulated, Staking, Fiat support |
 | [Nexo](https://nexo.com/) | Digital asset platform | Buy/Earn/Borrow/Trade, Interest accounts, Crypto loans, Credit card |
