@@ -284,6 +284,7 @@ A curated list of awesome Kaspa resources, tools, and projects.
 | [Cryptocurrency Checkout](https://cryptocurrencycheckout.com/) | Non-custodial decentralized gateway | Multi-crypto support, Plugins, Non-custodial, Decentralized | Open Source |  |
 | [Kaspa Hub Merchant Solutions](https://kaspahub.org/solutions/) | Business payment integration | Online payments, In-store POS, Donation pages, Business tools | Proprietary | [Discord](https://discord.com/invite/7umFvjcANE) |
 | [Kaspapay](https://github.com/Kasplabs/Kaspapay) | Open-source payment gateway | Self-hosted, Full control, Open-source, Developer-friendly | Open Source |  |
+| [KasGate](https://kasgate.app) | Non custodial Kaspa payment gateway for merchants | Pay Links, QR POS, WooCommerce, Shopify, Direct KAS and instant USDC/USDT payouts, HTTP 402 pay per call APIs, L1 webhooks, AI agent MCP tools | [MIT](https://github.com/Kasgate/kasgate/blob/main/LICENSE) | [X](https://x.com/KasGateHQ)<br>[GitHub](https://github.com/Kasgate/kasgate) |
 
 #### Fiat On-Ramps
 
