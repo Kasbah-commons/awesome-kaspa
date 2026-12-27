@@ -216,6 +216,7 @@ A curated list of awesome Kaspa resources, tools, and projects.
 | [SwapSpace](https://swapspace.co/) | Exchange aggregator | 440+ cryptocurrencies, Best rates, No account, Multiple sources |
 | [RocketX](https://www.rocketx.exchange/) | Cross-chain exchange | Multi-chain swaps, Liquidity aggregation, Best execution |
 | [LetsExchange](https://letsexchange.io/) | Crypto-to-crypto exchange | Instant swaps, 3500+ pairs, Cashback, No limits |
+| [SwapKing](https://swapking.io/) | Non-custodial instant exchange | Swaps to and from KAS, No registration, Fixed/floating rates, ID only if a transaction is flagged |
 | [CoinoSwap](https://www.coinoswap.com/) | Non-custodial aggregator | No registration, Best rates, Aggregator, Non-custodial |
 | [HoudiniSwap](https://houdiniswap.com/) | Privacy-focused Monero swaps | Monero integration, Anonymous, Cross-chain, Privacy-first |
 | [Swyftx](https://swyftx.com/) | Australian crypto exchange | 440+ cryptos, Recurring buys, Stop-loss, Tax reports, AU regulated |
